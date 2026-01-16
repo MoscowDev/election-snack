@@ -1,0 +1,7 @@
+public enum ElectionLevel {
+    PRESIDENTIAL,
+    GUBERNATORIAL,
+    SENATORIAL,
+    HOUSE_OF_REPRESENTATIVES,
+    HOUSE_OF_ASSEMBLY
+}
